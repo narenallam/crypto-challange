@@ -1,0 +1,33 @@
+# Hardhat
+artifacts/
+cache/
+typechain/
+typechain-types/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Testing
+coverage/
+coverage.json
+
+# OS files
+.DS_Store
+
+# Misc
+test-result.png
